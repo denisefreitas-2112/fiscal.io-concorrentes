@@ -1,1 +1,110 @@
-{}
+{
+  "Fsist": {
+    "hash": "2c2bd7bf83906dc9cfaed64e9d01d450",
+    "url": "https://www.fsist.com.br/planos",
+    "data": "2026-11-23T19:58:28.801606",
+    "snippets": []
+  },
+  "Sieg": {
+    "hash": "948f7718f6bc8a552c92d470d287fecd",
+    "url": "https://www.sieg.com/planos",
+    "data": "2026-11-23T19:58:30.467833",
+    "snippets": [
+      "Em poucos minutos, analisamos seu cenário e indicamos o melhor plano para você."
+    ]
+  },
+  "Jettax": {
+    "hash": "95d93e171252313b7820414838cbd21f",
+    "url": "https://www.jettax.com.br/planos",
+    "data": "2026-11-23T19:58:32.729434",
+    "snippets": []
+  },
+  "Hubstrom": {
+    "hash": "8ed3589b9bfc44eb095e867b40abc888",
+    "url": "https://hubstrom.com/precos",
+    "data": "2026-11-23T19:58:33.435313",
+    "snippets": []
+  },
+  "Monitor DFe": {
+    "hash": "768e9a30a7e71ed87a12f9e545c027ea",
+    "url": "https://monitordfe.com.br/planos",
+    "data": "2026-11-23T19:58:34.685167",
+    "snippets": []
+  },
+  "Fluvi": {
+    "hash": "5eb7760e60385e197fe9c7f8207c5eaa",
+    "url": "https://usefluvi.com.br/precos",
+    "data": "2026-11-23T19:58:36.365286",
+    "snippets": []
+  },
+  "v360": {
+    "hash": "ca6864bfe1fea20ed145dbdef3cdfb46",
+    "url": "https://v360.io/ia-para-gestao-fiscal",
+    "data": "2026-11-23T19:58:40.903716",
+    "snippets": []
+  },
+  "Vistax": {
+    "hash": "ccdb373bcb353eab51c4e295b91a349f",
+    "url": "https://www.vistaxtech.com/planos",
+    "data": "2026-11-23T19:58:42.036425",
+    "snippets": []
+  },
+  "Unecount": {
+    "hash": "302511290dcf0e582acf1a53e23692e1",
+    "url": "https://www.unecont.com/precos",
+    "data": "2026-11-23T19:58:43.481169",
+    "snippets": []
+  },
+  "Notalize": {
+    "hash": "fc2faad1606f678961f50766b7b41900",
+    "url": "https://notalize.app/precos",
+    "data": "2026-11-23T19:58:45.820696",
+    "snippets": []
+  },
+  "Autmais": {
+    "hash": "c86eb50f04a70dd4deb68d2e5b786c2c",
+    "url": "https://www.autmais.com.br/planos",
+    "data": "2026-11-23T19:58:46.698711",
+    "snippets": []
+  },
+  "Qive": {
+    "hash": "efa68df0430145ee21c3640267c696e6",
+    "url": "https://qive.com.br/planos",
+    "data": "2026-11-23T19:58:49.255882",
+    "snippets": [
+      "Planos para todas as empresas | Qive",
+      "Planos da Qive",
+      "Temos o plano Qive perfeito para o seu negócio",
+      "Planos personalizados",
+      "Planos flexíveis de acordo com o portfólio de clientes do seu escritório."
+    ]
+  },
+  "Klaus Fiscal": {
+    "hash": "45376588fcf1d6deb024fbd4de366e32",
+    "url": "https://klausfiscal.com.br/planos",
+    "data": "2026-11-23T19:58:51.295177",
+    "snippets": []
+  },
+  "QYON": {
+    "hash": "7480c1023c35415a47645e6e83ef860b",
+    "url": "https://qyon.com/br/planos",
+    "data": "2026-11-23T19:58:52.645828",
+    "snippets": [
+      "QYON | Planos IA",
+      "Planos IA",
+      "Escolha seu plano de IA.",
+      "Planos de IA",
+      "De R$ 129",
+      "Selecionar Plano ↗",
+      "O uso dos agentes consome os créditos do plano.",
+      "De R$ 199",
+      "De R$ 259",
+      "Escolha seu plano",
+      "← Voltar e alterar plano",
+      "Resumo do plano e adicionais",
+      "Escolher Plano ↗",
+      "Escolha um plano para continuar",
+      "Escolher plano"
+    ]
+  }
+}
